@@ -51,7 +51,7 @@ Procedure-:
 
 ## ACTIVITY DIAGRAM:
 
-<img width="977" height="702" alt="image" src="https://github.com/user-attachments/assets/6556b63a-d300-4203-a125-992a04a10cca" />
+<img width="1238" height="897" alt="image" src="https://github.com/user-attachments/assets/8119e868-fec7-4e4c-87d6-c8edce5e2c4d" />
 
 
 ## COMMUNICATION DIAGRAM:
